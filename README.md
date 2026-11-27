@@ -1,3 +1,4 @@
+
 # Python Activity-Based Learning – 10 Case Studies
 
 ## About the Project
@@ -261,3 +262,7 @@ This repository represents the learning, implementation, testing, and documentat
 This project was completed as part of the Python Activity-Based Learning assignment. It helped develop practical programming knowledge, logical thinking, and problem-solving skills through hands-on implementation.
 
 **Thank you!**
+=======
+# python-based-learning-learning
+A collection of 10 unique Python case studies demonstrating real-world problem-solving through programming concepts such as conditionals, loops, lists, tuples, functions, matrices, data validation, and algorithms. Developed as part of Python Activity-Based Learning using VS Code, Git, and GitHub.
+>>>>>>> 3e23771f5400eb272a28af91f6822ea95104425b
